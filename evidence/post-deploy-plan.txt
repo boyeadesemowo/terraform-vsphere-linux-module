@@ -1,0 +1,38 @@
+[0m[1mmodule.linux_vm["tf-app01"].data.vsphere_datacenter.dc: Reading...[0m[0m
+[0m[1mmodule.linux_vm["tf-db01"].data.vsphere_datacenter.dc: Reading...[0m[0m
+[0m[1mmodule.linux_vm["tf-web01"].data.vsphere_datacenter.dc: Reading...[0m[0m
+[0m[1mmodule.linux_vm["tf-app01"].data.vsphere_datacenter.dc: Read complete after 0s [id=datacenter-3][0m
+[0m[1mmodule.linux_vm["tf-db01"].data.vsphere_datacenter.dc: Read complete after 0s [id=datacenter-3][0m
+[0m[1mmodule.linux_vm["tf-web01"].data.vsphere_datacenter.dc: Read complete after 0s [id=datacenter-3][0m
+[0m[1mmodule.linux_vm["tf-app01"].data.vsphere_resource_pool.pool: Reading...[0m[0m
+[0m[1mmodule.linux_vm["tf-db01"].data.vsphere_resource_pool.pool: Reading...[0m[0m
+[0m[1mmodule.linux_vm["tf-web01"].data.vsphere_network.network: Reading...[0m[0m
+[0m[1mmodule.linux_vm["tf-web01"].data.vsphere_datastore.datastore: Reading...[0m[0m
+[0m[1mmodule.linux_vm["tf-web01"].data.vsphere_resource_pool.pool: Reading...[0m[0m
+[0m[1mmodule.linux_vm["tf-app01"].data.vsphere_virtual_machine.template: Reading...[0m[0m
+[0m[1mmodule.linux_vm["tf-app01"].data.vsphere_network.network: Reading...[0m[0m
+[0m[1mmodule.linux_vm["tf-db01"].data.vsphere_network.network: Reading...[0m[0m
+[0m[1mmodule.linux_vm["tf-app01"].data.vsphere_datastore.datastore: Reading...[0m[0m
+[0m[1mmodule.linux_vm["tf-db01"].data.vsphere_datastore.datastore: Reading...[0m[0m
+[0m[1mmodule.linux_vm["tf-app01"].data.vsphere_network.network: Read complete after 0s [id=network-42][0m
+[0m[1mmodule.linux_vm["tf-db01"].data.vsphere_virtual_machine.template: Reading...[0m[0m
+[0m[1mmodule.linux_vm["tf-web01"].data.vsphere_datastore.datastore: Read complete after 0s [id=datastore-50][0m
+[0m[1mmodule.linux_vm["tf-db01"].data.vsphere_resource_pool.pool: Read complete after 0s [id=resgroup-49][0m
+[0m[1mmodule.linux_vm["tf-app01"].data.vsphere_resource_pool.pool: Read complete after 0s [id=resgroup-49][0m
+[0m[1mmodule.linux_vm["tf-db01"].data.vsphere_datastore.datastore: Read complete after 0s [id=datastore-50][0m
+[0m[1mmodule.linux_vm["tf-web01"].data.vsphere_virtual_machine.template: Reading...[0m[0m
+[0m[1mmodule.linux_vm["tf-db01"].data.vsphere_network.network: Read complete after 0s [id=network-42][0m
+[0m[1mmodule.linux_vm["tf-web01"].data.vsphere_network.network: Read complete after 0s [id=network-42][0m
+[0m[1mmodule.linux_vm["tf-web01"].data.vsphere_resource_pool.pool: Read complete after 0s [id=resgroup-49][0m
+[0m[1mmodule.linux_vm["tf-app01"].data.vsphere_datastore.datastore: Read complete after 0s [id=datastore-50][0m
+[0m[1mmodule.linux_vm["tf-web01"].data.vsphere_virtual_machine.template: Read complete after 1s [id=423d4094-9f8d-f543-1228-71d86fe28a10][0m
+[0m[1mmodule.linux_vm["tf-app01"].data.vsphere_virtual_machine.template: Read complete after 1s [id=423d4094-9f8d-f543-1228-71d86fe28a10][0m
+[0m[1mmodule.linux_vm["tf-db01"].data.vsphere_virtual_machine.template: Read complete after 1s [id=423d4094-9f8d-f543-1228-71d86fe28a10][0m
+[0m[1mmodule.linux_vm["tf-web01"].vsphere_virtual_machine.vm: Refreshing state... [id=423d3b6d-7513-5a64-acb3-de9abb07f7c8][0m
+[0m[1mmodule.linux_vm["tf-app01"].vsphere_virtual_machine.vm: Refreshing state... [id=423db80a-f118-4e86-2d06-656605de8cd7][0m
+[0m[1mmodule.linux_vm["tf-db01"].vsphere_virtual_machine.vm: Refreshing state... [id=423db884-ab61-37ff-040c-425a7b929dea][0m
+
+[0m[1m[32mNo changes.[0m[1m Your infrastructure matches the configuration.[0m
+
+[0mTerraform has compared your real infrastructure against your configuration
+and found no differences, so no changes are needed.

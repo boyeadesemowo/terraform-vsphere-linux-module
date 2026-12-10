@@ -1,0 +1,37 @@
+datacenter_name    = "DC-HOMELAB"
+template_name      = "rhel10-template"
+datastore_name     = "ESXI-DATASTORE"
+resource_pool_name = "192.168.1.219/Resources"
+network_name       = "VM Network"
+
+# Confirm the gateway, DNS server, and these addresses are correct and unused.
+ipv4_gateway = "192.168.1.1"
+dns_servers  = ["192.168.1.1"]
+domain       = "homelab.local"
+environment  = "lab"
+
+servers = {
+  tf-web01 = {
+    num_cpus      = 2
+    memory_mb     = 2048
+    ipv4_address  = "192.168.1.131"
+    server_role   = "web"
+    extra_disk_gb = 0
+  }
+  tf-app01 = {
+    num_cpus      = 4
+    memory_mb     = 8192
+    ipv4_address  = "192.168.1.132"
+    server_role   = "application"
+    extra_disk_gb = 0
+  }
+  tf-db01 = {
+    num_cpus      = 4
+    memory_mb     = 8192
+    ipv4_address  = "192.168.1.133"
+    server_role   = "database"
+    extra_disk_gb = 50
+  }
+}
+
+efi_secure_boot_enabled = true
